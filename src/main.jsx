@@ -17,6 +17,8 @@ import {
   Mail,
 } from "lucide-react";
 import "./styles.css";
+import ProjectRefresh from "./components/ProjectRefresh.jsx";
+import PortfolioProfile from "./components/PortfolioProfile.jsx";
 
 const socials = {
   github: "https://github.com/jacobscup",
@@ -78,13 +80,13 @@ function App() {
             </div>
 
             <h1>
-              Full-Stack <span>Blockchain</span> Developer.
+              Full-Stack <span>Software & Blockchain</span> Developer.
             </h1>
 
             <p className="hero-text">
-              I build smart contracts, Web3 applications, and blockchain
-              integrations with a strong focus on testing, security, and
-              reliable transaction logic.
+              I build web applications, backend systems, AI-powered workflows,
+              and EVM smart contracts — translating product requirements into
+              reliable software with clear data and transaction logic.
             </p>
 
             <div className="hero-actions">
@@ -170,25 +172,10 @@ function App() {
 
         {/* STATS */}
         <section className="stats">
-          <div>
-            <strong>58</strong>
-            <span>Security-focused tests</span>
-          </div>
-
-          <div>
-  <strong>3+</strong>
-  <span>Featured projects</span>
-</div>
-
-          <div>
-            <strong>EVM</strong>
-            <span>Primary hands-on focus</span>
-          </div>
-
-          <div>
-            <strong>24/7</strong>
-            <span>Builder mindset</span>
-          </div>
+          <div><strong>4</strong><span>Featured engineering projects</span></div>
+          <div><strong>Full-stack</strong><span>Frontend through backend APIs</span></div>
+          <div><strong>EVM</strong><span>Primary blockchain focus</span></div>
+          <div><strong>AI + Web3</strong><span>Product integration experience</span></div>
         </section>
 
         {/* PROJECTS */}
@@ -468,6 +455,9 @@ function App() {
           </article>
         </section>
 
+        <ProjectRefresh />
+        <PortfolioProfile />
+
         {/* SECURITY */}
         <section
           id="security"
@@ -704,12 +694,12 @@ function App() {
           <p className="kicker">LET'S BUILD</p>
 
           <h2>
-            Have a Web3 project that needs development help?
+            Have a product or engineering challenge to solve?
           </h2>
 
           <p>
-            I'm open to contract work, freelance projects,
-            and full-time opportunities.
+            I'm open to software, backend, full-stack and blockchain opportunities,
+            as well as contract work.
           </p>
 
           <div className="hero-actions">
@@ -744,7 +734,7 @@ function App() {
           © {new Date().getFullYear()} Olawale Israel
         </span>
 
-        <span>Full-Stack Blockchain Developer</span>
+        <span>Full-Stack Software & Blockchain Developer</span>
 
         <div className="footer-links">
           <a
