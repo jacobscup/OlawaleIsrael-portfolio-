@@ -166,7 +166,7 @@ function ProjectCard({ project }) {
         <div className="case-study-content">
           <section className="case-study-screenshot-section">
             <p className="case-study-label">PROJECT SCREENSHOT</p>
-            <img className="case-study-screenshot" src={project.image} alt={project.imageAlt} loading="lazy" />
+            <a className="case-study-screenshot-link" href={project.image} target="_blank" rel="noreferrer" aria-label={`Open full-size screenshot: ${project.name}`}><img className="case-study-screenshot" src={project.image} alt={project.imageAlt} loading="lazy" /></a>
             <p className="case-study-image-caption">A captured view of the project interface.</p>
           </section>
           <section>
