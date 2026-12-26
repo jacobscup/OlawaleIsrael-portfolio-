@@ -231,3 +231,27 @@ footer { max-width: 1124px; margin: auto; padding: 27px 0 40px; border-top: 1px 
   .refresh-project-summary { min-height: 0; }
   .refresh-project-links { gap: 13px; }
 }
+
+
+/* Expandable project case studies */
+.case-study { margin-top: 22px; border-top: 1px solid var(--line); padding-top: 16px; }
+.case-study > summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 12px; color: var(--accent); font-size: 11px; font-weight: 700; }
+.case-study > summary::-webkit-details-marker { display: none; }
+.case-study > summary svg { transition: transform .2s ease; }
+.case-study[open] > summary svg { transform: rotate(180deg); }
+.case-study > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; border-radius: 3px; }
+.case-study-content { display: grid; gap: 20px; padding-top: 20px; }
+.case-study-content section { min-width: 0; }
+.case-study-content section > p:last-child { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.8; }
+.case-study-content ul { margin: 0; padding-left: 17px; color: #b8c1cc; font-size: 10px; line-height: 1.9; }
+.case-study-label { margin: 0 0 9px; color: var(--accent2); font: 9px var(--mono); letter-spacing: .13em; }
+.case-architecture { display: flex; flex-wrap: wrap; align-items: stretch; gap: 7px; }
+.case-architecture-step { flex: 1 1 115px; min-width: 0; border: 1px solid var(--line); border-radius: 7px; padding: 10px; background: rgba(255,255,255,.015); }
+.case-architecture-step span, .case-architecture-step strong { display: block; }
+.case-architecture-step span { color: #778291; font: 8px var(--mono); margin-bottom: 7px; }
+.case-architecture-step strong { color: #dce4eb; font-size: 9px; line-height: 1.5; font-weight: 600; }
+.case-architecture-arrow { align-self: center; flex: 0 0 auto; color: var(--accent); transform: rotate(0deg); }
+@media (max-width: 560px) {
+  .case-architecture { display: grid; grid-template-columns: 1fr; }
+  .case-architecture-arrow { transform: rotate(90deg); justify-self: center; }
+}
