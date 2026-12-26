@@ -25,6 +25,7 @@ const socials = {
   linkedin: "https://www.linkedin.com/in/israel-olawale-951277447/",
   x: "https://x.com/JacobConcierge",
   email: "mailto:isrealolawale315@gmail.com",
+  whatsapp: "https://wa.me/2348068530721",
 };
 
 function App() {
@@ -65,8 +66,8 @@ function App() {
           </a>
         </nav>
 
-        <a className="nav-cta" href={socials.email}>
-          Let's work <ArrowUpRight size={16} />
+        <a className="nav-cta" href={socials.whatsapp} target="_blank" rel="noreferrer">
+          WhatsApp <ArrowUpRight size={16} />
         </a>
       </header>
 
@@ -94,8 +95,8 @@ function App() {
                 View my work <ArrowUpRight size={17} />
               </a>
 
-              <a className="button secondary" href={socials.email}>
-                Contact me <Mail size={17} />
+              <a className="button secondary" href={socials.whatsapp} target="_blank" rel="noreferrer">
+                WhatsApp me <Mail size={17} />
               </a>
             </div>
 
@@ -433,6 +434,15 @@ function App() {
               href={socials.email}
             >
               Start a conversation <Send size={16} />
+            </a>
+
+            <a
+              className="button secondary"
+              href={socials.whatsapp}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Chat on WhatsApp <Send size={16} />
             </a>
 
             <a
