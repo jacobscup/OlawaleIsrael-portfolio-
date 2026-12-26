@@ -33,7 +33,7 @@ const projects = [
     ],
     stack: ["React", "TypeScript", "Node.js", "Express", "Supabase", "OpenAI API"],
     icon: BrainCircuit,
-    repo: "https://github.com/jacobscup",
+    repo: "https://github.com/jacobscup/Diaspora-Investor-AI",
     live: null
   },
   {
@@ -50,7 +50,7 @@ const projects = [
     ],
     stack: ["React", "TypeScript", "Node.js", "OpenAI API", "Supabase"],
     icon: Sparkles,
-    repo: "https://github.com/jacobscup",
+    repo: "https://github.com/jacobscup/Jacob-AI",
     live: null
   }
 ];
