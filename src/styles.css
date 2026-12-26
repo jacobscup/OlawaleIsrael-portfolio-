@@ -326,3 +326,23 @@ footer { max-width: 1124px; margin: auto; padding: 27px 0 40px; border-top: 1px 
   .case-architecture-connector span { top: 0; bottom: 0; left: 50%; right: auto; width: 1px; height: auto; background: linear-gradient(rgba(140,255,114,.18), rgba(140,255,114,.65)); }
   .case-architecture-connector svg { transform: rotate(135deg); }
 }
+
+
+/* Real project screenshots inside case studies */
+.case-study-screenshot-section { min-width: 0; }
+.case-study-screenshot {
+  display: block;
+  width: 100%;
+  max-height: 330px;
+  object-fit: contain;
+  object-position: center;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #eef1f5;
+}
+.case-study-image-caption {
+  margin: 7px 0 0 !important;
+  color: #788493 !important;
+  font-size: 9px !important;
+  line-height: 1.5 !important;
+}
