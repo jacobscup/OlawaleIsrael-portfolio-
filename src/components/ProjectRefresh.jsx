@@ -108,14 +108,20 @@ const projects = [
 
 function ArchitectureFlow({ items }) {
   return (
-    <div className="case-architecture">
+    <div className="case-architecture" role="img" aria-label={`System architecture flow: ${items.map(([label, value]) => `${label}, ${value}`).join(" then ")}`}>
       {items.map(([label, value], index) => (
         <React.Fragment key={label}>
           <div className="case-architecture-step">
-            <span>{label}</span>
+            <span className="case-architecture-index">LAYER {String(index + 1).padStart(2, "0")}</span>
+            <span className="case-architecture-label">{label}</span>
             <strong>{value}</strong>
           </div>
-          {index < items.length - 1 && <ArrowUpRight className="case-architecture-arrow" size={16} aria-hidden="true" />}
+          {index < items.length - 1 && (
+            <div className="case-architecture-connector" aria-hidden="true">
+              <span />
+              <ArrowUpRight size={15} />
+            </div>
+          )}
         </React.Fragment>
       ))}
     </div>
