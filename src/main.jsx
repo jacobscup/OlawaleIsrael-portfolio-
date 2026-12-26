@@ -81,13 +81,13 @@ function App() {
             </div>
 
             <h1>
-              Full-Stack <span>Software & Blockchain</span> Developer.
+              Blockchain <span>& AI</span> Developer.
             </h1>
 
             <p className="hero-text">
-              I build web applications, backend systems, AI-powered workflows,
-              and EVM smart contracts — translating product requirements into
-              reliable software with clear data and transaction logic.
+              I build EVM smart contracts, Web3 applications, and AI-powered products.
+              My work combines Solidity, backend engineering, and practical AI
+              integrations to solve real-world problems.
             </p>
 
             <div className="hero-actions">
