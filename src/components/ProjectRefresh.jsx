@@ -5,6 +5,8 @@ const projects = [
   {
     number: "01",
     name: "EZCO",
+    image: "/images/ezco-dashboard.webp",
+    imageAlt: "EZCO property marketplace and smart-contract listing interface",
     category: "BLOCKCHAIN · SMART CONTRACTS · PROPTECH",
     status: "Security testing completed",
     summary: "A decentralized real-estate escrow platform concept designed to support Nigerians in the diaspora with more transparent property transactions and on-chain payment workflows.",
@@ -39,6 +41,8 @@ const projects = [
   {
     number: "02",
     name: "Diaspora Investor AI",
+    image: "/images/diaspora-investor-ai-dashboard.webp",
+    imageAlt: "Diaspora Investor AI investor leads dashboard",
     category: "AI · FULL-STACK · PROPTECH",
     status: "Active development",
     summary: "An AI-assisted investor discovery platform designed to identify public signals of personal Nigerian real-estate investment interest among people in the diaspora and organize relevant prospects for review.",
@@ -73,6 +77,8 @@ const projects = [
   {
     number: "03",
     name: "Jacob AI",
+    image: "/images/jacob-ai-dashboard.webp",
+    imageAlt: "Jacob AI career and jobs workspace",
     category: "AI INTEGRATION · PRODUCTIVITY",
     status: "Feature development",
     summary: "A personal AI-assisted workflow for generating professional social content and managing drafts across multiple platforms.",
@@ -158,6 +164,11 @@ function ProjectCard({ project }) {
           <ChevronDown size={16} aria-hidden="true" />
         </summary>
         <div className="case-study-content">
+          <section className="case-study-screenshot-section">
+            <p className="case-study-label">PROJECT SCREENSHOT</p>
+            <img className="case-study-screenshot" src={project.image} alt={project.imageAlt} loading="lazy" />
+            <p className="case-study-image-caption">A captured view of the project interface.</p>
+          </section>
           <section>
             <p className="case-study-label">THE PROBLEM</p>
             <p>{project.caseStudy.problem}</p>
