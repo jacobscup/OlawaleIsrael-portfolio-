@@ -179,6 +179,7 @@ function App() {
         </section>
         {/* FEATURED PROJECTS */}
         <ProjectRefresh />
+        <PortfolioProfile />
 
         
 
