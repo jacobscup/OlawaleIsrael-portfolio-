@@ -31,17 +31,25 @@ const socials = {
 function App() {
   const [menuOpen, setMenuOpen] = React.useState(false);
 
-  // Clear a section fragment on a full page load so refreshing returns visitors
-  // to the top instead of restoring the last navigation section.
+  // Prevent the browser from restoring the previous scroll position on refresh.
   React.useLayoutEffect(() => {
+    if ("scrollRestoration" in window.history) {
+      window.history.scrollRestoration = "manual";
+    }
+
+    // Remove any section hash and reliably return to the hero after the page paints.
     if (window.location.hash) {
       window.history.replaceState(
         null,
         "",
         window.location.pathname + window.location.search
       );
-      window.scrollTo(0, 0);
     }
+
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    requestAnimationFrame(() => {
+      window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    });
   }, []);
 
   const closeMenu = () => setMenuOpen(false);
