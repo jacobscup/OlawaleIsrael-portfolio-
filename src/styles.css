@@ -346,3 +346,22 @@ footer { max-width: 1124px; margin: auto; padding: 27px 0 40px; border-top: 1px 
   font-size: 9px !important;
   line-height: 1.5 !important;
 }
+
+
+/* Real project screenshots inside case studies */
+.case-study-screenshot-section { min-width: 0; }
+.case-study-screenshot {
+  display: block;
+  width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  object-position: center;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #0b1014;
+}
+.case-study-image-caption {
+  margin: 8px 0 0 !important;
+  color: #7f8b98 !important;
+  font: 9px var(--mono) !important;
+}
