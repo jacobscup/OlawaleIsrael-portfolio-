@@ -195,7 +195,7 @@ footer { max-width: 1124px; margin: auto; padding: 27px 0 40px; border-top: 1px 
 
 /* Portfolio refresh: current project, profile and technical toolkit */
 .refresh-work { border-top: 1px solid var(--line); }
-.refresh-project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } align-items: start;
+.refresh-project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; }
 .refresh-project-card, .refresh-skill-card { border: 1px solid var(--line); border-radius: 13px; background: linear-gradient(145deg, rgba(255,255,255,.025), rgba(255,255,255,.008)); padding: 26px; min-width: 0; }
 .refresh-project-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
 .refresh-project-number { color: var(--accent); font: 10px var(--mono); }
@@ -364,4 +364,35 @@ footer { max-width: 1124px; margin: auto; padding: 27px 0 40px; border-top: 1px 
   margin: 8px 0 0 !important;
   color: #7f8b98 !important;
   font: 9px var(--mono) !important;
+}
+
+
+/* Screenshot presentation: fill the case-study column and open full-size on click */
+.case-study-screenshot-link {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #10151b;
+  cursor: zoom-in;
+}
+.case-study-screenshot-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+.case-study-screenshot {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 440px;
+  object-fit: contain;
+  object-position: center;
+  border: 0;
+  border-radius: 0;
+  background: #10151b;
+  transition: transform .25s ease;
+}
+.case-study-screenshot-link:hover .case-study-screenshot {
+  transform: scale(1.015);
 }
